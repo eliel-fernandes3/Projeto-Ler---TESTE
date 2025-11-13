@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #012b55;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cabeçalho com a imagem como título */
+.titulo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.titulo img {
+  width: 60%; 
+  height: 180px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+.titulo hr {
+  width: 900px;
+  border: 1px solid #007bff;
+  margin: 10px auto;
+}
+
+.titulo p {
+  font-size: 14px;
+  color: #f0f0f0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Área de conteúdo (formulário centralizado) */
+.conteudo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Cartão com os botões */
+.card {
+  background-color: #03057a;
+  text-align: center;
+  width: 600px;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0px 0px 20px rgba(36, 6, 145, 0.15);
+}
+
+/* Botões */
+button {
+  width: 400px;
+  padding: 10px;
+  border: groove #025ab8;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+.btn-sobre {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: hwb(0 100% 0%);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+.btn-sobre:hover {
+  background-color: #00122581;
+}
+img {
+  max-width: 100%;
+  height: auto;
+
+}
+a {
+  text-decoration: none;
+  color: inherit;
+} 
+a:hover {
+  text-decoration: underline;
+}
+image {
+  max-width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'poppins', sans-serif;
+  background-color: #453cc5;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: rgb(240, 224, 224);
+}
+
+.sobre img {
+  border-radius: 50%;
+  border: #04027ec4 solid 4px;
+  width: 150px;
+  height: 150px;
+  display: block;
+  margin: 30px auto 20px auto;
+  box-shadow: 0 5 15px rgba(0, 0, 0, 0.4);
+}
+.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: hwb(0 100% 0%);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+.btn-voltar:hover {
+  background-color: #00122581;
+}
+.btn-info {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: hwb(0 100% 0%);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+.btn-info:hover {
+  background-color: #00122581;
+}
